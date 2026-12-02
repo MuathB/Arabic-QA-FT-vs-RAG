@@ -1,0 +1,7 @@
+.ipynb_checkpoints/
+__pycache__/
+.env
+qlora-output/
+qlora-checkpoints/
+c4ai-command-r7b-arabic-02-2025/
+*.npy

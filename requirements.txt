@@ -1,0 +1,13 @@
+torch
+transformers
+peft
+bitsandbytes
+accelerate
+datasets
+sentence-transformers
+scikit-learn
+pandas
+numpy
+nltk
+tqdm
+google-generativeai
